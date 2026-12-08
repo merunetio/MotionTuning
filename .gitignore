@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.exe
+dist/
+build/
+models/
+Log/
+*.pmx
+*.vmd
+*.gguf
